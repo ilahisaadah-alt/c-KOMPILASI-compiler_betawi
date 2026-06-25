@@ -1,0 +1,22 @@
+PROGRAM -> STATEMENT*
+
+STATEMENT ->
+    ASSIGN
+  | INPUT
+  | PRINT
+  | IF
+
+ASSIGN ->
+    IDENTIFIER '=' EXPRESSION ';'
+
+PRINT ->
+    cetakkin IDENTIFIER ';'
+
+INPUT ->
+    ambilin IDENTIFIER ';'
+
+IF ->
+    kalo IDENTIFIER OPERATOR NUMBER ';'
+
+-------------------------------------------------
+Grammar ini digunakan sebagai aturan penulisan Bahasa Betawi yang akan diterima compiler.

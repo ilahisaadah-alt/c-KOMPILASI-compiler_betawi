@@ -1,0 +1,28 @@
+keyword
+-------------
+| Keyword | Fungsi             |
+| ------- | ------------------ |
+|         |
+| kalo    | if                 |        
+| atawa   | else               |
+| selame  | while              |
+| ulang   | loop               |
+| balik   | return             |
+| iye     | true               |
+| kaga    | false              |
+| kosong  | null               |
+--------------------------------
+
+
+
+
+builtin
+---------------
+| Fungsi   | Keterangan          |        
+| -------  | ----------          |
+| cetakkin | print               |
+| ambilin  | input               |
+| buletin  | int                 |
+| koma     | float (desimal)     |
+| tulisan  | str                 |
+| panjang  | len                 |

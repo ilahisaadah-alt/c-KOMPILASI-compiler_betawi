@@ -1,0 +1,12 @@
+Pada proyek ini saya membuat Compiler Mini Bahasa Betawi menggunakan Python.
+
+Compiler ini terdiri dari beberapa tahapan:
+
+Lexer
+Parser
+Parse Tree
+Syntax Tree
+AST
+Semantic Analysis
+Optimization
+Code Generator
